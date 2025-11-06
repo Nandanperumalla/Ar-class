@@ -1,0 +1,319 @@
+{
+  "sceneGraph": {
+    "nodes": [
+      {
+        "id": "sun",
+        "type": "model",
+        "name": "Sun",
+        "position": [0, 3, 0],
+        "rotation": [0, 0, 0],
+        "scale": [1, 1, 1],
+        "asset": "sun",
+        "color": "#FFEB3B"
+      },
+      {
+        "id": "ocean",
+        "type": "model",
+        "name": "Ocean",
+        "position": [0, -2, 0],
+        "rotation": [-1.57, 0, 0],
+        "scale": [5, 1, 5],
+        "asset": "ground",
+        "color": "#2196F3"
+      },
+      {
+        "id": "water_drop_1",
+        "type": "model",
+        "name": "Water Drop 1",
+        "position": [1, -1.5, 0],
+        "rotation": [0, 0, 0],
+        "scale": [0.3, 0.3, 0.3],
+        "asset": "water_drop",
+        "color": "#3498DB"
+      },
+      {
+        "id": "water_drop_2",
+        "type": "model",
+        "name": "Water Drop 2",
+        "position": [-1, -1.5, 0],
+        "rotation": [0, 0, 0],
+        "scale": [0.3, 0.3, 0.3],
+        "asset": "water_drop",
+        "color": "#3498DB"
+      },
+      {
+        "id": "cloud",
+        "type": "model",
+        "name": "Cloud",
+        "position": [0, 2, -2],
+        "rotation": [0, 0, 0],
+        "scale": [1.5, 1.5, 1.5],
+        "asset": "cloud",
+        "color": "#FFFFFF"
+      },
+      {
+        "id": "rain_drop_1",
+        "type": "model",
+        "name": "Rain Drop 1",
+        "position": [0.5, 1.5, -2],
+        "rotation": [0, 0, 0],
+        "scale": [0.2, 0.2, 0.2],
+        "asset": "water_drop",
+        "color": "#3498DB"
+      },
+      {
+        "id": "rain_drop_2",
+        "type": "model",
+        "name": "Rain Drop 2",
+        "position": [-0.5, 1.5, -2],
+        "rotation": [0, 0, 0],
+        "scale": [0.2, 0.2, 0.2],
+        "asset": "water_drop",
+        "color": "#3498DB"
+      },
+      {
+        "id": "arrow_evaporation",
+        "type": "text",
+        "name": "Evaporation Arrow",
+        "position": [0.5, 0.5, 0],
+        "text": "↑ Evaporation",
+        "color": "#FFFFFF"
+      },
+      {
+        "id": "arrow_condensation",
+        "type": "text",
+        "name": "Condensation Arrow",
+        "position": [0, 2.5, -2],
+        "text": "Condensation",
+        "color": "#FFFFFF"
+      },
+      {
+        "id": "arrow_precipitation",
+        "type": "text",
+        "name": "Precipitation Arrow",
+        "position": [0, 0.5, -2],
+        "text": "↓ Precipitation",
+        "color": "#FFFFFF"
+      }
+    ],
+    "actions": [
+      {
+        "id": "show_sun",
+        "type": "show",
+        "targetNodeId": "sun",
+        "startTime": 0,
+        "duration": 1,
+        "properties": {}
+      },
+      {
+        "id": "show_ocean",
+        "type": "show",
+        "targetNodeId": "ocean",
+        "startTime": 0.5,
+        "duration": 1,
+        "properties": {}
+      },
+      {
+        "id": "show_evaporation_text",
+        "type": "show",
+        "targetNodeId": "arrow_evaporation",
+        "startTime": 5,
+        "duration": 1,
+        "properties": {}
+      },
+      {
+        "id": "animate_water_rising_1",
+        "type": "animate",
+        "targetNodeId": "water_drop_1",
+        "startTime": 8,
+        "duration": 5,
+        "properties": {
+          "fromPosition": [1, -1.5, 0],
+          "toPosition": [1, 2, -2]
+        }
+      },
+      {
+        "id": "animate_water_rising_2",
+        "type": "animate",
+        "targetNodeId": "water_drop_2",
+        "startTime": 9,
+        "duration": 5,
+        "properties": {
+          "fromPosition": [-1, -1.5, 0],
+          "toPosition": [-1, 2, -2]
+        }
+      },
+      {
+        "id": "show_cloud",
+        "type": "show",
+        "targetNodeId": "cloud",
+        "startTime": 12,
+        "duration": 1,
+        "properties": {}
+      },
+      {
+        "id": "show_condensation_text",
+        "type": "show",
+        "targetNodeId": "arrow_condensation",
+        "startTime": 14,
+        "duration": 1,
+        "properties": {}
+      },
+      {
+        "id": "show_precipitation_text",
+        "type": "show",
+        "targetNodeId": "arrow_precipitation",
+        "startTime": 20,
+        "duration": 1,
+        "properties": {}
+      },
+      {
+        "id": "animate_rain_falling_1",
+        "type": "animate",
+        "targetNodeId": "rain_drop_1",
+        "startTime": 22,
+        "duration": 3,
+        "properties": {
+          "fromPosition": [0.5, 1.5, -2],
+          "toPosition": [0.5, -1.5, 0]
+        }
+      },
+      {
+        "id": "animate_rain_falling_2",
+        "type": "animate",
+        "targetNodeId": "rain_drop_2",
+        "startTime": 23,
+        "duration": 3,
+        "properties": {
+          "fromPosition": [-0.5, 1.5, -2],
+          "toPosition": [-0.5, -1.5, 0]
+        }
+      },
+      {
+        "id": "hide_rain_drops",
+        "type": "hide",
+        "targetNodeId": "rain_drop_1",
+        "startTime": 25,
+        "duration": 1,
+        "properties": {}
+      },
+      {
+        "id": "rotate_cloud",
+        "type": "animate",
+        "targetNodeId": "cloud",
+        "startTime": 12,
+        "duration": 20,
+        "properties": {
+          "rotation": [0, 0.1, 0]
+        }
+      }
+    ],
+    "camera": {
+      "path": [
+        {
+          "time": 0,
+          "position": [0, 0, 8],
+          "target": [0, 0, 0]
+        },
+        {
+          "time": 5,
+          "position": [3, 1, 6],
+          "target": [0, -1, 0]
+        },
+        {
+          "time": 12,
+          "position": [0, 3, 6],
+          "target": [0, 2, -2]
+        },
+        {
+          "time": 22,
+          "position": [0, 1, 7],
+          "target": [0, 0, -2]
+        },
+        {
+          "time": 28,
+          "position": [0, 0, 8],
+          "target": [0, 0, 0]
+        }
+      ]
+    },
+    "narration": [
+      {
+        "text": "Welcome to the water cycle. This animation shows how water moves continuously through our environment.",
+        "startTime": 0,
+        "duration": 6,
+        "nodeId": null
+      },
+      {
+        "text": "The cycle begins with evaporation, where the sun's heat causes water to turn into vapor and rise into the sky.",
+        "startTime": 8,
+        "duration": 6,
+        "nodeId": "water_drop_1"
+      },
+      {
+        "text": "As the water vapor rises higher, it cools and condenses to form clouds.",
+        "startTime": 14,
+        "duration": 6,
+        "nodeId": "cloud"
+      },
+      {
+        "text": "When clouds become heavy, precipitation occurs as rain, snow, or hail.",
+        "startTime": 20,
+        "duration": 5,
+        "nodeId": "rain_drop_1"
+      },
+      {
+        "text": "The water flows back to oceans, lakes, and rivers, completing the cycle.",
+        "startTime": 25,
+        "duration": 5,
+        "nodeId": "ocean"
+      }
+    ],
+    "duration": 30
+  },
+  "checklist": [
+    {
+      "fact": "The water cycle describes continuous movement of water on Earth",
+      "covered": true,
+      "timeAnchor": 0,
+      "nodeId": null,
+      "narrationIndex": 0
+    },
+    {
+      "fact": "Evaporation occurs when sun's heat turns water into vapor",
+      "covered": true,
+      "timeAnchor": 8,
+      "nodeId": "water_drop_1",
+      "narrationIndex": 1
+    },
+    {
+      "fact": "Water vapor rises into the atmosphere",
+      "covered": true,
+      "timeAnchor": 8,
+      "nodeId": "water_drop_1",
+      "narrationIndex": 1
+    },
+    {
+      "fact": "Condensation forms clouds as vapor cools",
+      "covered": true,
+      "timeAnchor": 14,
+      "nodeId": "cloud",
+      "narrationIndex": 2
+    },
+    {
+      "fact": "Precipitation occurs when clouds become heavy",
+      "covered": true,
+      "timeAnchor": 20,
+      "nodeId": "rain_drop_1",
+      "narrationIndex": 3
+    },
+    {
+      "fact": "Water flows back to bodies of water, completing the cycle",
+      "covered": true,
+      "timeAnchor": 25,
+      "nodeId": "ocean",
+      "narrationIndex": 4
+    }
+  ]
+}
+

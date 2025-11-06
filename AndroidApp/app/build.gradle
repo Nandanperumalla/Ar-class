@@ -1,0 +1,95 @@
+plugins {
+    id 'com.android.application'
+    id 'kotlin-android'
+    id 'com.google.gms.google-services'
+}
+
+android {
+    namespace "com.arclass.app"
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.arclass.app"
+        minSdk 28
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        
+        // Load API keys from local.properties (secure, not committed to git)
+        def localProperties = new Properties()
+        def localPropertiesFile = rootProject.file('local.properties')
+        if (localPropertiesFile.exists()) {
+            localProperties.load(new FileInputStream(localPropertiesFile))
+        }
+        
+        // API Key from local.properties (optional)
+        buildConfigField "String", "OPENAI_API_KEY", 
+            "\"${localProperties.getProperty('OPENAI_API_KEY', 'YOUR_OPENAI_API_KEY_HERE')}\""
+        
+        // ResValue for API key (alternative method)
+        resValue "string", "openai_api_key", 
+            localProperties.getProperty('OPENAI_API_KEY', '')
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    kotlinOptions {
+        jvmTarget = '1.8'
+    }
+
+    buildFeatures {
+        viewBinding true
+        buildConfig true  // Enable BuildConfig to store API keys
+    }
+}
+
+dependencies {
+    // Android Core
+    implementation 'androidx.core:core-ktx:1.9.0'
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.8.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+
+    // Firebase
+    implementation platform('com.google.firebase:firebase-bom:31.2.0')
+    implementation 'com.google.firebase:firebase-firestore-ktx'
+    implementation 'com.google.firebase:firebase-storage-ktx'
+
+    // ML Kit - Text Recognition
+    implementation 'com.google.mlkit:text-recognition:16.0.0'
+
+    // ARCore
+    implementation 'com.google.ar:core:1.37.0'
+
+    // CameraX
+    implementation "androidx.camera:camera-camera2:1.2.3"
+    implementation "androidx.camera:camera-lifecycle:1.2.3"
+    implementation "androidx.camera:camera-view:1.2.3"
+
+    // PDF Reading
+    implementation 'com.tom-roush:pdfbox-android:2.0.27.0'
+    
+    // File Picker
+    implementation 'androidx.activity:activity-ktx:1.7.2'
+
+    // Unity Integration (if exporting Unity scene)
+    // implementation files('libs/unity-classes.jar')
+
+    // Testing
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+}
+

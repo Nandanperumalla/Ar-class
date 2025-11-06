@@ -1,0 +1,11 @@
+# Copy this file to local.properties and add your API keys
+# This file is in .gitignore and won't be committed to version control
+
+# OpenAI API Key (Optional - for enhanced question generation)
+# Use a placeholder; do not commit real secrets.
+OPENAI_API_KEY=YOUR_OPENAI_API_KEY
+
+# Google Cloud Vision API Key (Optional - for image analysis)
+# Use a placeholder; do not commit real secrets.
+GOOGLE_CLOUD_VISION_API_KEY=YOUR_GOOGLE_CLOUD_VISION_API_KEY
+

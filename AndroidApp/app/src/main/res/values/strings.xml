@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ARClass</string>
+    <string name="scan_textbook">Scan Textbook Page</string>
+    <string name="quiz_mode">Quiz Mode</string>
+    <string name="my_progress">My Progress</string>
+</resources>
+

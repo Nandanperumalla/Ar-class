@@ -1,0 +1,32 @@
+{
+  "name": "arclass-backend",
+  "version": "1.0.0",
+  "description": "ARClass backend API for PDF to 3D animation pipeline",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": ["arclass", "pdf", "3d", "animation"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "multer": "^1.4.5-lts.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "uuid": "^9.0.1",
+    "bull": "^4.11.5",
+    "redis": "^4.6.10",
+    "mongoose": "^8.0.3",
+    "aws-sdk": "^2.1499.0",
+    "socket.io": "^4.6.1",
+    "express-validator": "^7.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
+

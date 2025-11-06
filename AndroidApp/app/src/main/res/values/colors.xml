@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light & Vibrant Highlight Colors -->
+    <color name="primary">#8E44AD</color> <!-- Bright Purple -->
+    <color name="primary_dark">#6C3483</color>
+    <color name="primary_light">#BB8FCE</color> <!-- Light Purple Highlight -->
+    <color name="accent">#00CED1</color> <!-- Bright Cyan/Turquoise -->
+    <color name="accent_dark">#008B8B</color>
+    <color name="accent_light">#40E0D0</color> <!-- Light Cyan Highlight -->
+    <color name="background_light">#F8F9FA</color> <!-- Very Light Background -->
+    <color name="background_white">#FFFFFF</color>
+    <color name="text_primary">#2C3E50</color> <!-- Dark Blue-Grey -->
+    <color name="text_secondary">#95A5A6</color> <!-- Light Grey -->
+    <color name="success">#2ECC71</color> <!-- Bright Green -->
+    <color name="error">#E74C3C</color> <!-- Bright Red -->
+    <color name="warning">#F39C12</color> <!-- Bright Orange -->
+    
+    <!-- Additional Highlight Colors -->
+    <color name="highlight_purple">#A569BD</color> <!-- Soft Purple Highlight -->
+    <color name="highlight_cyan">#5DADE2</color> <!-- Bright Blue Highlight -->
+    <color name="highlight_green">#52BE80</color> <!-- Mint Green -->
+    <color name="highlight_pink">#F1948A</color> <!-- Light Pink -->
+    <color name="highlight_yellow">#F7DC6F</color> <!-- Light Yellow -->
+</resources>
